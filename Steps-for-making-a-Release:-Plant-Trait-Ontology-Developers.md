@@ -9,4 +9,5 @@
 
 * Push the result to GitHub : po.obo and po.owl are updated (also other files)
 
-* Create a new release on GitHub (tab Release): [https://github.com/Planteome/plant-ontology/releases](https://github.com/Planteome/plant-ontology/releases)
+* Create a new release on GitHub (tab Release): [https://github.com/Planteome/plant-trait-ontology/releases](https://github.com/Planteome/plant-trait-ontology/releases)
+
