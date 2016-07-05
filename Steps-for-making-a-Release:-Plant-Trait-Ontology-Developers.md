@@ -1,3 +1,5 @@
+See also the instructions here: https://github.com/Planteome/plant-trait-ontology/blob/master/README-editors.md
+
 * Run the make file using the command: 
  - update the imports:
    - make all_imports
@@ -11,3 +13,5 @@
 
 * Create a new release on GitHub (tab Release): [https://github.com/Planteome/plant-trait-ontology/releases](https://github.com/Planteome/plant-trait-ontology/releases)
 
+
+ 
