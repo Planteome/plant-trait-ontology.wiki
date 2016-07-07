@@ -21,6 +21,21 @@ def: "A plant trait (TO:0000387) which is a morphological quality of a plant ana
 Note: PATO morphology does include "number_of"
 
 
+### Number_of
+     Was : ‘amount’ (PATO:0000070) and inheres_in [PO](already changed by Laurel)
+     Now : ‘has number of’ (PATO:0001555) and inheres_in [PO]
+
+
+
+
+### Frequency (sensu a number per surface area)
+     ‘amount’ (PATO:0000070) and inheres_in [PO] and part_of [PO]
+     ‘has number of’ (PATO:0001555) and inheres_in [PO]
+
+
+
+
+
 ### Angle
      ’orientation’ (PATO:0000133) and  inheres_in [PO]
 ### Quality traits
@@ -35,40 +50,45 @@ Note: PATO morphology does include "number_of"
 
 ### Composition
      ‘composition’ (PATO:0000025)  and inheres_in [CHEBI]
-## Number of, frequency
-### Number of
-     Was : ‘amount’ (PATO:0000070) and inheres_in [PO](already changed by Laurel)
-     Now : ‘has number of’ (PATO:0001555) and inheres_in [PO]
-### Frequency (sensu a number per surface area)
-     ‘amount’ (PATO:0000070) and inheres_in [PO] and part_of [PO]
-     ‘has number of’ (PATO:0001555) and inheres_in [PO]
+
+
+
 ## Biotic and Abiotic stress
 note that the diseases come from EO
+
 ### Sensitivity and response
      ‘sensitivity toward’ (PATO:0000085) and inheres_in [CHEBI|EO]  and occurs_in ‘whole plant’ (PO:0000003)
      ‘sensitivity toward’ (PATO:0000085) and inheres_in [GO] (ex:TO:0000095)
      ‘sensitivity toward’ (PATO:0000085) and inheres_in [EO] (ex:TO:0000177)
+
 ### Resistance 
       ‘resistance to’ (PATO:0001046) and inheres_in [EO]  and occurs_in ‘whole plant’ (PO:0000003)
+
 ### Stress trait
       [TO] and and inheres_in [GO] (ex:TO:0000237)
+
 ### Tolerance
       ‘tolerant to’ (PATO:0000515) and inheres_in [EO] 
+
 ## Ratio
      ‘proportionality to’ (PATO:0001470) and inheres_in [PO|GO|TO|CHEBI] relative_to [PO|GO|TO|CHEBI]
      ‘proportionality to’ (PATO:0001470) and has_dividend_entity [CHEBI] and has_divisor_entity [CHEBI] and has_ratio_quality ‘amount’ (PATO:0000070)
      ‘proportionality to’ (PATO:0001470) and inheres_in [PATO] and occurs_in [PO] and relative_to [PATO]
       (same as number 1: ‘proportionality to’ (PATO:0001470) and inheres_in [CHEBI] relative_to [TO])
+
 ## Process related
 ### Activity (process quality)
       ‘process quality’ (PATO:0001236) and inheres_in [GO process|GO molecular function]
+
 ### Time
       ‘time’ (PATO:0000165) and inheres_in [TO|GO process]
 ### Rate
       ‘rate’ (PATO:0000161) and inheres_in [GO process]
+
 ### Growth and development traits
      Was: ‘quality’ (PATO:0000001) and inheres_in [GO process] (already changed by Laurel)
      Now: ‘process quality’ (PATO:0001236) and inheres_in [GO process]
+
 ### cycle trait
      ‘process quality’ (PATO:0001236) and inheres_in [GO process|
 
