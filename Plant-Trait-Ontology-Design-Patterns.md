@@ -23,8 +23,8 @@ Note: PATO morphology does include "number_of"
 
 
 # has_number_of
-     Was : ‘amount’ (PATO:0000070) and inheres_in [PO](already changed by Laurel)
-     Now : ‘has number of’ (PATO:0001555) and inheres_in [PO]
+     Was : ‘amount’ (PATO:0000070) and inheres_in [PO] (already changed by Laurel)
+     Now : ‘has number of’ (PATO:0001555) and inheres_in [PO], and 'occurs in'some [PO] 
 
 * 'inheres_in' the thing you're counting, 'occurs_in' whatever larger entity
 
@@ -33,6 +33,8 @@ Note: PATO morphology does include "number_of"
 
 * See the discussion here: [Feb_18th,_2016_Ontology_Working_Group_Meeting](http://wiki.planteome.org/index.php/Feb_18th,_2016_Ontology_Working_Group_Meeting)
 
+* Simpler pattern: ‘amount’ (PATO:0000070) and inheres_in [PO]
+** problem is 'amount' is confusing- see: https://github.com/pato-ontology/pato/issues/65
 
 
 # absent- number of entities is zero: (about 12 instances)
