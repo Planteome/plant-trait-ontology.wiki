@@ -6,12 +6,19 @@ This page lists the design patterns currently used and under development in the 
 ## “Simple” Morphological traits
      [‘physical object quality’ (PATO:0001241)] and inheres_in [PO|GO]
 
-* eg: 
-
 * Current EA: 'physical object quality' and ('inheres in' some 'plant anatomical entity')
+
 ** Currently does not encompass GO cellular components, how can these be included?
 ** Can we declare them to be 'plant anatomical entities (which they really are)??
 e.g. chloroplast, cell wall etc
+
+* eg: 
+id: TO:0000017
+name: plant morphology trait
+def: "A plant trait (TO:0000387) which is a morphological quality of a plant anatomical entity (PO:0025131) or a constituent cellular component (GO:0005575) contained therein."
+
+* Note that here a decision was made to use  PATO:0001241 ! physical object quality to encompass plant morphological traits, rather than the PATO morphology (PATO:0000051) which only covers size, shape or structure (not color).
+Note: PATO morphology does include "number_of"
 
 
 ### Angle
