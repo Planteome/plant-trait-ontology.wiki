@@ -1,10 +1,19 @@
 Note: Copied from: https://github.com/Planteome/ibp-crossproducts/wiki/Current-Status-of-Formal-Definitions-in-TO
-on 7-7-2016
+on 7-7-2016 and updated.
 
-This page aims at listing the design patterns used in TO. The goal is to unify the existing patterns, to validate them, in order to use them as templates for TermGenie.
+This page lists the design patterns currently used and under development in the TO. The goal is to unify the existing patterns, to validate them, in order to use them as templates for TermGenie.
 
 ## “Simple” Morphological traits
      [‘physical object quality’ (PATO:0001241)] and inheres_in [PO|GO]
+
+* eg: 
+
+* Current EA: 'physical object quality' and ('inheres in' some 'plant anatomical entity')
+** Currently does not encompass GO cellular components, how can these be included?
+** Can we declare them to be 'plant anatomical entities (which they really are)??
+e.g. chloroplast, cell wall etc
+
+
 ### Angle
      ’orientation’ (PATO:0000133) and  inheres_in [PO]
 ### Quality traits
