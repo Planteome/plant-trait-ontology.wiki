@@ -1,9 +1,9 @@
-Note: Copied from: https://github.com/Planteome/ibp-crossproducts/wiki/Current-Status-of-Formal-Definitions-in-TO
-on 7-7-2016 and updated.
+_Note: Copied from: https://github.com/Planteome/ibp-crossproducts/wiki/Current-Status-of-Formal-Definitions-in-TO_
+_on 7-7-2016 and updated._
 
 This page lists the design patterns currently used and under development in the TO. The goal is to unify the existing patterns, to validate them, in order to use them as templates for TermGenie.
 
-## “Simple” Morphological traits
+# “Simple” Morphological traits
      [‘physical object quality’ (PATO:0001241)] and inheres_in [PO|GO]
 
 * Current EA: 'physical object quality' and ('inheres in' some 'plant anatomical entity')
@@ -22,7 +22,7 @@ def: "A plant trait (TO:0000387) which is a morphological quality of a plant ana
 Note: PATO morphology does include "number_of"
 
 
-### has_number_of
+# has_number_of
      Was : ‘amount’ (PATO:0000070) and inheres_in [PO](already changed by Laurel)
      Now : ‘has number of’ (PATO:0001555) and inheres_in [PO]
 
@@ -31,7 +31,12 @@ Note: PATO morphology does include "number_of"
 * eg: number of anthers in a stamen
 'has number of' and ('occurs in' some stamen) and ('inheres in' some anther)
 
+* See the discussion here: [Feb_18th,_2016_Ontology_Working_Group_Meeting](http://wiki.planteome.org/index.php/Feb_18th,_2016_Ontology_Working_Group_Meeting)
 
+
+
+# absent- number of entities is zero: (about 12 instances)
+* in PATO 
 
 
 
