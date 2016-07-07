@@ -10,6 +10,7 @@ This page lists the design patterns currently used and under development in the 
 
 ** Currently does not encompass GO cellular components, how can these be included?
 ** Can we declare them to be 'plant anatomical entities (which they really are)??
+
 e.g. chloroplast, cell wall etc
 
 * eg: 
@@ -21,9 +22,16 @@ def: "A plant trait (TO:0000387) which is a morphological quality of a plant ana
 Note: PATO morphology does include "number_of"
 
 
-### Number_of
+### has_number_of
      Was : ‘amount’ (PATO:0000070) and inheres_in [PO](already changed by Laurel)
      Now : ‘has number of’ (PATO:0001555) and inheres_in [PO]
+
+* 'inheres_in' the thing you're counting, 'occurs_in' whatever larger entity
+
+* eg: number of anthers in a stamen
+'has number of' and ('occurs in' some stamen) and ('inheres in' some anther)
+
+
 
 
 
