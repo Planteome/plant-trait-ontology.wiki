@@ -1,5 +1,6 @@
 In use: 
 * TO:0000001 to TO:0001067 (TO:0001053 open)
+
 ** TO:0001060-TO:0001067 have been assigned, but terms are still being created....(8-17-17)
 
 
