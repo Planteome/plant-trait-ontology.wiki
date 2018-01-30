@@ -1,7 +1,7 @@
 In use: 
 * TO:0000001 to TO:0001067
 
-** Note:TO:0001061-TO:0001067 have been assigned, but terms are still being created....(8-17-17)
+** Note:TO:0001061-TO:0001067 have been assigned, but terms are still being created....(8-17-17)- note: except for TO:0001060
 
 * TO:0001068 to TO:0001070 ..... in use 12-7-17
 
