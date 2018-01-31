@@ -4,6 +4,8 @@ In use:
 ** Note:TO:0001061-TO:0001067 have been assigned, but terms are still being created....(1-31-18)
 
 * TO:0001068 to TO:0001070 ..... in use 12-7-17
+* TO:0001071
+
 
 * TO:0002600 to TO:0002768
 * TO:0005001 to TO:0005010
