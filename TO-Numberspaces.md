@@ -5,9 +5,9 @@ In use:
 New terms:
 * TO:0001061- inflorescence axis thickness
 * TO:0001062- number of panicle internodes
-* TO:0001063- inflorescence axis internode length
-* TO:0001064-
-* TO:0001065-
+* TO:0001063- panicle inflorescence internode length
+* TO:0001064- number of panicle branches per internode
+* TO:0001065- panicle inflorescence terminal primary branch length
 * TO:0001066- number of metaxylem vessels
 * TO:0001067-
 * TO:0001068- processing quality trait
