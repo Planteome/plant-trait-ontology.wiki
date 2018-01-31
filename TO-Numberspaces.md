@@ -2,6 +2,7 @@ In use:
 * TO:0000001 to TO:0001072
 
 ** Note:TO:0001061-TO:0001067 have been assigned, but terms are still being created....(1-31-18)
+New terms:
 * TO:0001061- inflorescence axis thickness
 * TO:0001062- number of panicle internodes
 * TO:0001063- inflorescence axis internode length
@@ -9,9 +10,6 @@ In use:
 * TO:0001065-
 * TO:0001066- number of metaxylem vessels
 * TO:0001067-
-
-
-New terms:
 * TO:0001068- processing quality trait
 * TO:0001069- cooking quality trait
 * TO:0001070- brewing quality trait
