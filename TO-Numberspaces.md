@@ -1,7 +1,7 @@
 In use: 
 * TO:0000001 to TO:0001072
 * New terms: 
-* Note: TO:0001061-TO:0001067 have been assigned for the requests from Cornell for rice traits.
+** Note: TO:0001061-TO:0001067 have been assigned for the requests from Cornell for rice traits.
 * TO:0001061- inflorescence axis thickness
 * TO:0001062- number of panicle internodes
 * TO:0001063- panicle inflorescence internode length
