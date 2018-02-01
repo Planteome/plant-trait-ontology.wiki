@@ -9,7 +9,7 @@ New terms:
 * TO:0001064- number of panicle branches per internode
 * TO:0001065- panicle inflorescence terminal primary branch length
 * TO:0001066- number of metaxylem vessels
-* TO:0001067-
+* TO:0001067- days to booting
 * TO:0001068- processing quality trait
 * TO:0001069- cooking quality trait
 * TO:0001070- brewing quality trait
