@@ -16,6 +16,7 @@ In use:
 * TO:0001072- inflorescence axis length
 * TO:0001073- fruit shattering
 * TO:0001074- legume pod shattering
+* TO:0001075- pulvinius size
 
 Also in use: 
 * TO:0002600 to TO:0002768
