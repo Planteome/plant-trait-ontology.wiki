@@ -17,7 +17,7 @@ In use:
 * TO:0001073- fruit shattering
 * TO:0001074- legume pod shattering
 * TO:0001075- pulvinius size
-* TO:0001075- infructescence development trait
+* TO:0001076- infructescence development trait
 
 Also in use: 
 * TO:0002600 to TO:0002768
