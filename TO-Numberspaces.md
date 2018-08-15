@@ -18,6 +18,27 @@ In use:
 * TO:0001074- legume pod shattering
 * TO:0001075- pulvinius size
 * TO:0001076- infructescence development trait
+* TO:0001097- achene fruit morphology trait
+* TO:0001077- berry fruit morphology trait
+* TO:0001078- capsule fruit morphology trait
+* TO:0001079- caryopsis fruit morphology trait
+* TO:0001080- drupe fruit morphology trait
+* TO:0001081- follicle fruit morphology trait
+* TO:0001082- legume fruit morphology trait
+* TO:0001083- nut fruit morphology trait
+* TO:0001084- samara fruit morphology trait
+* TO:0001085- schizocarp fruit morphology trait
+* TO:0001086- silique fruit morphology trait
+* TO:0001087- achene fruit weight
+* TO:0001088- berry fruit weight
+* TO:0001089- capsule fruit weight
+* TO:0001090- drupe fruit weight
+* TO:0001091- follicle fruit weight
+* TO:0001092- legume fruit weight
+* TO:0001093- nut fruit weight
+* TO:0001094- samara fruit weight
+* TO:0001095- schizocarp fruit weight
+* TO:0001096- silique fruit weight
 
 Also in use: 
 * TO:0002600 to TO:0002768
