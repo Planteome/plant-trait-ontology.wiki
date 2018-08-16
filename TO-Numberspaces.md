@@ -39,6 +39,18 @@ In use:
 * TO:0001094- samara fruit weight
 * TO:0001095- schizocarp fruit weight
 * TO:0001096- silique fruit weight
+* TO:0001097- hesperidium fruit morphology trait
+* TO:0001098- pepo fruit morphology trait
+* TO:0001099- pome fruit morphology trait
+* TO:0001100- circumscissile capsule fruit morphology trait
+* TO:0001101- utricle capsule fruit morphology trait
+* TO:0001102- coccarium capsule fruit morphology trait
+* TO:0001103- loculicidal capsule fruit morphology trait
+* TO:0001104- poricidal capsule fruit morphology trait
+* TO:0001105- septicidal capsule fruit morphology trait
+* TO:0001106- loment fruit morphology trait
+
+
 
 Also in use: 
 * TO:0002600 to TO:0002768
