@@ -1,7 +1,7 @@
 In use: 
 * TO:0000001 to TO:0001072
 
-* New terms: 
+* Recently added terms: 
 * TO:0001061- inflorescence axis thickness
 * TO:0001062- number of panicle internodes
 * TO:0001063- panicle inflorescence internode length
@@ -50,6 +50,7 @@ In use:
 * TO:0001106- loment fruit morphology trait
 * TO:0001107- hesperidium fruit morphology trait
 * TO:0001108- grain volume trait
+* TO:0001109- grain color trait
 
 Also in use: 
 * TO:0002600 to TO:0002768
