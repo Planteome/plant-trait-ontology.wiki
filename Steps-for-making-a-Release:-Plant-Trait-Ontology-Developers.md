@@ -1,9 +1,9 @@
 
 
 * Run the make file using the command: 
- - update the imports:
+ - update the imports: (can be run to just update the imports without doing a full release)
    - make all_imports
- - prepare the release:
+ - To prepare the release:
    - make prepare_release
  - release:
    - make all
