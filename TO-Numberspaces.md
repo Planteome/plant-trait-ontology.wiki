@@ -51,6 +51,7 @@ In use:
 * TO:0001107- hesperidium fruit morphology trait
 * TO:0001108- grain volume trait
 * TO:0001109- grain color trait
+* TO:0001110- spike inflorescence morphology trait 
 
 Also in use: 
 * TO:0002600 to TO:0002768
