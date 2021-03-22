@@ -65,3 +65,4 @@ Also in use:
 * TO:1000074- linolenic acid content
 * TO:1000075- palmitic acid content
 
+Obsoletes:
