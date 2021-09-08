@@ -64,5 +64,6 @@ Also in use:
 * TO:1000001 to TO:1000073 - Terms from the TermGenie tool
 * TO:1000074- linolenic acid content
 * TO:1000075- palmitic acid content
+* TO:2000000 to TO:2999999- Anne Thessen: TO terms for Planteome Knowledge graph
 
 Obsoletes:
