@@ -53,6 +53,7 @@ In use:
 * TO:0001109- grain color trait
 * TO:0001110- spike inflorescence morphology trait
 * TO:0001111- Heterodera glycines response
+* TO:0001112- root width
 
 
 Also in use: 
