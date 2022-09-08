@@ -54,6 +54,7 @@ In use:
 * TO:0001110- spike inflorescence morphology trait
 * TO:0001111- Heterodera glycines response
 * TO:0001112- root width
+* TO:0007000- seed volume
 
 
 Also in use: 
