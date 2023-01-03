@@ -54,7 +54,6 @@ In use:
 * TO:0001110- spike inflorescence morphology trait
 * TO:0001111- Heterodera glycines response
 * TO:0001112- root width
-* TO:0007000- seed volume
 
 New in 2023: 
 * TO:0001113- leaflet morphology trait
@@ -76,5 +75,6 @@ Also in use:
 * TO:1000074- linolenic acid content
 * TO:1000075- palmitic acid content
 * TO:2000000 to TO:2999999- Anne Thessen: TO terms for Planteome Knowledge graph
+* TO:0007000- seed volume
 
 Obsoletes:
