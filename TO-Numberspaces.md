@@ -1,5 +1,5 @@
 In use: 
-* TO:0000001 to TO:0001072
+* TO:0000001 to TO:0001112
 
 * Recently added terms: 
 * TO:0001061- inflorescence axis thickness
@@ -55,6 +55,15 @@ In use:
 * TO:0001111- Heterodera glycines response
 * TO:0001112- root width
 * TO:0007000- seed volume
+
+New in 2023: 
+* TO:0001113- leaflet morphology trait
+* TO:0001114- leaflet area
+* TO:0001115- leaflet length
+* TO:0001116- leaflet shape
+* TO:0001117- leaflet weight
+* TO:0001118- leaflet width
+
 
 
 Also in use: 
