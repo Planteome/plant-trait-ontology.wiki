@@ -62,6 +62,11 @@ New in 2023:
 * TO:0001116- leaflet shape
 * TO:0001117- leaflet weight
 * TO:0001118- leaflet width
+* TO:0001119- leaflet size
+* TO:0001120- specific leaflet weight
+* TO:0001121- compound leaf morphology trait
+* TO:0001122 - specific leaf weight
+* TO:0001123 - specific leaflet area
 
 
 
