@@ -1,7 +1,7 @@
 In use: 
 * TO:0000001 to TO:0001112
 
-* Recently added terms: 
+* Recently added terms:
 * TO:0001061- inflorescence axis thickness
 * TO:0001062- number of panicle internodes
 * TO:0001063- panicle inflorescence internode length
