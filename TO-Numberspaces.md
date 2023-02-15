@@ -67,7 +67,8 @@ New in 2023:
 * TO:0001121- compound leaf morphology trait
 * TO:0001122 - specific leaf weight
 * TO:0001123 - specific leaflet area
-* TO:0001124 -root phosphorus content
+* TO:0001124 - root phosphorus content
+* TO:0001125 - pod number trait
 
 Pending: leaflet arrangement
 
