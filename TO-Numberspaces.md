@@ -69,6 +69,17 @@ New in 2023:
 * TO:0001123 - specific leaflet area
 * TO:0001124 - root phosphorus content
 * TO:0001125 - pod number trait
+* TO:0001126 - bulb morphology trait
+* TO:0001127 - bulb diameter
+* TO:0001128 - bulb height
+* TO:0001129 - bulb width
+* TO:0001130 - bulb color
+* TO:0001131 - capsule fruit width
+* TO:0001132 - capsule fruit length
+* TO:0001133 - capsule fruit thickness
+* TO:0001134 - capsule seed number
+
+
 
 Pending: leaflet arrangement
 
