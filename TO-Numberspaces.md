@@ -79,6 +79,7 @@ New in 2023:
 * TO:0001133 - capsule fruit thickness
 * TO:0001134 - capsule seed number
 * TO:0001135 - capsule fruit number
+* TO:0001136 - grain protein content
 
 
 Pending: leaflet arrangement
