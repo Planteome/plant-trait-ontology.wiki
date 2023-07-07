@@ -83,7 +83,8 @@ New in 2023:
 * TO:0001137 - leaflet margin morphology
 * TO:0001138 - leaflet color 
 * TO:0001139 - leaflet pubescence
-* TO:0001140 - leaflet chlorophyll content 
+* TO:0001140 - leaflet chlorophyll content
+* TO:0001141 - rodent damage response trait
 
 Pending: leaflet arrangement
 
