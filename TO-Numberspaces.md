@@ -85,6 +85,7 @@ New in 2023:
 * TO:0001139 - leaflet pubescence
 * TO:0001140 - leaflet chlorophyll content
 * TO:0001141 - rodent damage response trait
+* TO:0001142 - legume fruit yield
 
 Pending: leaflet arrangement
 
