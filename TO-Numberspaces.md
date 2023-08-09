@@ -92,6 +92,22 @@ Aug 2023 Release V5.0 New terms:
 * TO:0003031 pepo fruit weight
 * TO:0003032 pepo fresh weight
 * TO:0003033 pepo dry weight
+* TO:0003034 leaf moisture content
+* TO:0003035 stem moisture content
+* TO:0003036 root moisture content
+* TO:0003037 plant moisture content
+* TO:0003038 shoot moisture content*
+* TO:0003039 infructescence moisture content
+* TO:0003040 pepo fruit moisture content
+* TO:0003041 second order infructescence moisture content
+* TO:0003042 tuberous root tuber moisture content
+* TO:0003043 subterranean shoot axis tuber moisture content
+* TO:0003044 legume fruit moisture content
+* TO:0003045 panicle moisture content
+* TO:0003046 ear moisture content
+* TO:0003047 cob moisture content
+* TO:0003048 spike moisture content
+
 
 
 New in 2023: 
