@@ -94,9 +94,6 @@ Aug 2023 Release V5.0 New terms:
 * TO:0003033 pepo dry weight
 
 
-
-
-
 New in 2023: 
 * TO:0001113- leaflet morphology trait
 * TO:0001114- leaflet area
