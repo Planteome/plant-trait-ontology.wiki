@@ -1,7 +1,7 @@
 In use: 
 * TO:0000001 to TO:0001112
 
-Recently added terms:
+Older Terms Added:
 * TO:0001061- inflorescence axis thickness
 * TO:0001062- number of panicle internodes
 * TO:0001063- panicle inflorescence internode length
@@ -50,10 +50,52 @@ Recently added terms:
 * TO:0001106- loment fruit morphology trait
 * TO:0001107- hesperidium fruit morphology trait
 * TO:0001108- grain volume trait
+
+October 2020 Release V4.0 New terms:
 * TO:0001109- grain color trait
-* TO:0001110- spike inflorescence morphology trait
+* TO:0001110- spike inflorescence morphology trait     
+* TO:1000074- linolenic acid content
+* TO:1000075- palmitic acid content
+
+Aug 2023 Release V5.0 New terms:
 * TO:0001111- Heterodera glycines response
 * TO:0001112- root width
+* TO:0003000 stem fresh weight
+* TO:0003001 stem dry weight
+* TO:0003002 infructescence fresh weight
+* TO:0003003 infructescence dry weight
+* TO:0003004 fruit fresh weight
+* TO:0003005 fruit dry weight
+* TO:0003006 second order infructescence morphology trait
+* TO:0003007 hand fresh weight
+* TO:0003009 tuberous root tuber weight
+* TO:0003010 tuberous root tuber fresh weight
+TO:0003011 tuberous root tuber dry weight
+TO:0003012 subterranean shoot axis tuber fresh weight
+TO:0003013 subterranean shoot axis tuber dry weight
+TO:0003014 grain fresh weight
+TO:0003015 grain dry weight
+TO:0003016 100-grain fresh weight
+TO:0003018 1000-grain fresh weight
+TO:0003019 1000-grain dry weight
+TO:0003020 panicle fresh weight
+TO:0003021 panicle dry weight
+TO:0003022 ear fresh weight
+TO:0003023 ear dry weight
+TO:0003024 cob fresh weight
+TO:0003025 cob dry weight
+TO:0003026 spike weight
+TO:0003027 spike fresh weight
+TO:0003028 spike dry weight
+TO:0003029 legume dry weight
+TO:0003030 legume fresh weight
+TO:0003031 pepo fruit weight
+TO:0003032 pepo fresh weight
+TO:0003033 pepo dry weight
+
+
+
+
 
 New in 2023: 
 * TO:0001113- leaflet morphology trait
@@ -97,8 +139,7 @@ Also in use:
 * TO:0003049 to TO:0003101 - content (phosphorus, carbon, nitrogen and potassium) traits for agrO
 * TO:0006001 to TO:0006069
 * TO:1000001 to TO:1000073 - Terms from the TermGenie tool
-* TO:1000074- linolenic acid content
-* TO:1000075- palmitic acid content
+
 * TO:2000000 to TO:2999999- Anne Thessen: TO terms for Planteome Knowledge graph
 * TO:0007000- seed volume
 
