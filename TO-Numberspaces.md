@@ -70,28 +70,28 @@ Aug 2023 Release V5.0 New terms:
 * TO:0003007 hand fresh weight
 * TO:0003009 tuberous root tuber weight
 * TO:0003010 tuberous root tuber fresh weight
-TO:0003011 tuberous root tuber dry weight
-TO:0003012 subterranean shoot axis tuber fresh weight
-TO:0003013 subterranean shoot axis tuber dry weight
-TO:0003014 grain fresh weight
-TO:0003015 grain dry weight
-TO:0003016 100-grain fresh weight
-TO:0003018 1000-grain fresh weight
-TO:0003019 1000-grain dry weight
-TO:0003020 panicle fresh weight
-TO:0003021 panicle dry weight
-TO:0003022 ear fresh weight
-TO:0003023 ear dry weight
-TO:0003024 cob fresh weight
-TO:0003025 cob dry weight
-TO:0003026 spike weight
-TO:0003027 spike fresh weight
-TO:0003028 spike dry weight
-TO:0003029 legume dry weight
-TO:0003030 legume fresh weight
-TO:0003031 pepo fruit weight
-TO:0003032 pepo fresh weight
-TO:0003033 pepo dry weight
+* TO:0003011 tuberous root tuber dry weight
+* TO:0003012 subterranean shoot axis tuber fresh weight
+* TO:0003013 subterranean shoot axis tuber dry weight
+* TO:0003014 grain fresh weight
+* TO:0003015 grain dry weight
+* TO:0003016 100-grain fresh weight
+* TO:0003018 1000-grain fresh weight
+* TO:0003019 1000-grain dry weight
+* TO:0003020 panicle fresh weight
+* TO:0003021 panicle dry weight
+* TO:0003022 ear fresh weight
+* TO:0003023 ear dry weight
+* TO:0003024 cob fresh weight
+* TO:0003025 cob dry weight
+* TO:0003026 spike weight
+* TO:0003027 spike fresh weight
+* TO:0003028 spike dry weight
+* TO:0003029 legume dry weight
+* TO:0003030 legume fresh weight
+* TO:0003031 pepo fruit weight
+* TO:0003032 pepo fresh weight
+* TO:0003033 pepo dry weight
 
 
 
