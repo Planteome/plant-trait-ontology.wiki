@@ -177,12 +177,12 @@ Older Terms Added:
 * TO:0003076 second order infructescence phosphorus content
 * TO:0003077 infructescence phosphorus content
 * TO:0003078 pepo fruit phosphorus content
-● TO:0003079 second order infructescence phosphorus content
-● TO:0003080 tuberous root tuber phosphorus content
-● TO:0003081 subterranean shoot axis tuber phosphorus content
-● TO:0003082 grain phosphorus content
-● TO:0003083 panicle phosphorus content
-● TO:0003084 ear phosphorus content
+* TO:0003079 second order infructescence phosphorus content
+* TO:0003080 tuberous root tuber phosphorus content
+* TO:0003081 subterranean shoot axis tuber phosphorus content
+* TO:0003082 grain phosphorus content
+* TO:0003083 panicle phosphorus content
+* TO:0003084 ear phosphorus content
 * TO:0003085 cob phosphorus content
 * TO:0003086 spike phosphorus content
 * TO:0003087 legume fruit phosphorus content
@@ -200,8 +200,6 @@ Older Terms Added:
 * TO:0003099 cob carbon content
 * TO:0003100 spike carbon content
 * TO:0003101 legume fruit carbon content
-
-
 
 * TO:0007000- seed volume
 
