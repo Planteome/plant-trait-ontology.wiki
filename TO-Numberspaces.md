@@ -57,9 +57,41 @@ October 2020 Release V4.0 New terms:
 * TO:1000074- linolenic acid content
 * TO:1000075- palmitic acid content
 
-Aug 2023 Release V5.0 New terms:
+**Aug 2023 Release V5.0 New terms:**
 * TO:0001111- Heterodera glycines response
 * TO:0001112- root width
+* TO:0001113- leaflet morphology trait
+* TO:0001114- leaflet area
+* TO:0001115- leaflet length
+* TO:0001116- leaflet shape
+* TO:0001117- leaflet weight
+* TO:0001118- leaflet width
+* TO:0001119- leaflet size
+* TO:0001120- specific leaflet weight
+* TO:0001121- compound leaf morphology trait
+* TO:0001122 - specific leaf weight
+* TO:0001123 - specific leaflet area
+* TO:0001124 - root phosphorus content
+* TO:0001125 - pod number trait
+* TO:0001126 - bulb morphology trait
+* TO:0001127 - bulb diameter
+* TO:0001128 - bulb height
+* TO:0001129 - bulb width
+* TO:0001130 - bulb color
+* TO:0001131 - capsule fruit width
+* TO:0001132 - capsule fruit length
+* TO:0001133 - capsule fruit thickness
+* TO:0001134 - capsule seed number
+* TO:0001135 - capsule fruit number
+* TO:0001136 - grain protein content
+* TO:0001137 - leaflet margin morphology
+* TO:0001138 - leaflet color 
+* TO:0001139 - leaflet pubescence
+* TO:0001140 - leaflet chlorophyll content
+* TO:0001141 - rodent damage response trait
+* TO:0001142 - legume fruit yield
+
+**TO:0003000 to TO:0003033 - 32 weight traits for AgrO**
 * TO:0003000 stem fresh weight
 * TO:0003001 stem dry weight
 * TO:0003002 infructescence fresh weight
@@ -92,6 +124,8 @@ Aug 2023 Release V5.0 New terms:
 * TO:0003031 pepo fruit weight
 * TO:0003032 pepo fresh weight
 * TO:0003033 pepo dry weight
+
+**TO:0003034 to TO:0003048 - 15 moisture content traits for AgrO**
 * TO:0003034 leaf moisture content
 * TO:0003035 stem moisture content
 * TO:0003036 root moisture content
@@ -108,51 +142,18 @@ Aug 2023 Release V5.0 New terms:
 * TO:0003047 cob moisture content
 * TO:0003048 spike moisture content
 
+**TO:0003049 to TO:0003101 - mineral (phosphorus, carbon, nitrogen and potassium)content traits for AgrO**
 
 
-New in 2023: 
-* TO:0001113- leaflet morphology trait
-* TO:0001114- leaflet area
-* TO:0001115- leaflet length
-* TO:0001116- leaflet shape
-* TO:0001117- leaflet weight
-* TO:0001118- leaflet width
-* TO:0001119- leaflet size
-* TO:0001120- specific leaflet weight
-* TO:0001121- compound leaf morphology trait
-* TO:0001122 - specific leaf weight
-* TO:0001123 - specific leaflet area
-* TO:0001124 - root phosphorus content
-* TO:0001125 - pod number trait
-* TO:0001126 - bulb morphology trait
-* TO:0001127 - bulb diameter
-* TO:0001128 - bulb height
-* TO:0001129 - bulb width
-* TO:0001130 - bulb color
-* TO:0001131 - capsule fruit width
-* TO:0001132 - capsule fruit length
-* TO:0001133 - capsule fruit thickness
-* TO:0001134 - capsule seed number
-* TO:0001135 - capsule fruit number
-* TO:0001136 - grain protein content
-* TO:0001137 - leaflet margin morphology
-* TO:0001138 - leaflet color 
-* TO:0001139 - leaflet pubescence
-* TO:0001140 - leaflet chlorophyll content
-* TO:0001141 - rodent damage response trait
-* TO:0001142 - legume fruit yield
+
 
 Pending: leaflet arrangement
 
 
 Also in use: 
 * TO:0002600 to TO:0002768
-* TO:0003000 to TO:0003033 - weight traits for agrO
-* TO:0003034 to TO:0003048 - moisture content traits for agrO
-* TO:0003049 to TO:0003101 - content (phosphorus, carbon, nitrogen and potassium) traits for agrO
 * TO:0006001 to TO:0006069
 * TO:1000001 to TO:1000073 - Terms from the TermGenie tool
-
 * TO:2000000 to TO:2999999- Anne Thessen: TO terms for Planteome Knowledge graph
 * TO:0007000- seed volume
 
