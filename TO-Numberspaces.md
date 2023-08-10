@@ -146,10 +146,60 @@ Older Terms Added:
 * TO:0003047 cob moisture content
 * TO:0003048 spike moisture content
 
-**TO:0003049 to TO:0003101 - mineral (phosphorus, carbon, nitrogen and potassium)content traits for AgrO**
-
-
-
+**TO:0003049 to TO:0003101 - 53 mineral (phosphorus, carbon, nitrogen and potassium)content traits for AgrO**
+TO:0003049 leaf potassium content (leaf (PO:0025034))
+● TO:0003050 stem potassium content
+● TO:0003051 infructescence potassium content
+● TO:0003052 pepo fruit potassium content
+● TO:0003053 second order infructescence potassium content
+● TO:0003054 tuberous root tuber potassium content
+● TO:0003055 subterranean shoot axis tuber potassium content
+● TO:0003056 grain potassium content
+● TO:0003057 panicle potassium content
+● TO:0003058 ear potassium content
+● TO:0003059 cob potassium content
+● TO:0003060 spike potassium content
+● TO:0003061 legume fruit potassium content
+● TO:0003062 stem nitrogen content
+● TO:0003063 infructescence nitrogen content
+● TO:0003064 pepo fruit nitrogen content
+● TO:0003065 second order infructescence nitrogen content
+● TO:0003066 tuberous root tuber nitrogen content
+● TO:0003067 subterranean shoot axis tuber nitrogen content
+● TO:0003068 grain nitrogen content
+● TO:0003069 panicle nitrogen content
+● TO:0003070 ear nitrogen content
+● TO:0003071 cob nitrogen content
+● TO:0003072 spike nitrogen content
+● TO:0003073 legume fruit nitrogen content
+● TO:0003074 root nitrogen content
+● TO:0003075 stem phosphorus content
+● TO:0003076 second order infructescence phosphorus content
+● TO:0003077 infructescence phosphorus content
+● TO:0003078 pepo fruit phosphorus content
+● TO:0003079 second order infructescence phosphorus content
+● TO:0003080 tuberous root tuber phosphorus content
+● TO:0003081 subterranean shoot axis tuber phosphorus content
+● TO:0003082 grain phosphorus content
+● TO:0003083 panicle phosphorus content
+● TO:0003084 ear phosphorus content
+● TO:0003085 cob phosphorus content
+● TO:0003086 spike phosphorus content
+● TO:0003087 legume fruit phosphorus content
+● TO:0003088 leaf carbon content
+● TO:0003089 stem carbon content
+● TO:0003090 root carbon content
+● TO:0003091 infructescence carbon content
+● TO:0003092 pepo fruit carbon content
+● TO:0003093 second order infructescence carbon content
+● TO:0003094 tuberous root tuber carbon content
+● TO:0003095 subterranean shoot axis tuber carbon content
+● TO:0003096 grain carbon content
+● TO:0003097 panicle carbon content
+● TO:0003098 ear carbon content
+● TO:0003099 cob carbon content
+● TO:0003100 spike carbon content
+● TO:0003101 legume fruit carbon content
 
 
 
