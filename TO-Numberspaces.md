@@ -158,25 +158,25 @@ Older Terms Added:
 * TO:0003057 panicle potassium content
 * TO:0003058 ear potassium content
 * TO:0003059 cob potassium content
-● TO:0003060 spike potassium content
-● TO:0003061 legume fruit potassium content
-● TO:0003062 stem nitrogen content
-● TO:0003063 infructescence nitrogen content
-● TO:0003064 pepo fruit nitrogen content
-● TO:0003065 second order infructescence nitrogen content
-● TO:0003066 tuberous root tuber nitrogen content
-● TO:0003067 subterranean shoot axis tuber nitrogen content
-● TO:0003068 grain nitrogen content
-● TO:0003069 panicle nitrogen content
-● TO:0003070 ear nitrogen content
-● TO:0003071 cob nitrogen content
-● TO:0003072 spike nitrogen content
-● TO:0003073 legume fruit nitrogen content
-● TO:0003074 root nitrogen content
-● TO:0003075 stem phosphorus content
-● TO:0003076 second order infructescence phosphorus content
-● TO:0003077 infructescence phosphorus content
-● TO:0003078 pepo fruit phosphorus content
+* TO:0003060 spike potassium content
+* TO:0003061 legume fruit potassium content
+* TO:0003062 stem nitrogen content
+* TO:0003063 infructescence nitrogen content
+* TO:0003064 pepo fruit nitrogen content
+* TO:0003065 second order infructescence nitrogen content
+* TO:0003066 tuberous root tuber nitrogen content
+* TO:0003067 subterranean shoot axis tuber nitrogen content
+* TO:0003068 grain nitrogen content
+* TO:0003069 panicle nitrogen content
+* TO:0003070 ear nitrogen content
+* TO:0003071 cob nitrogen content
+* TO:0003072 spike nitrogen content
+* TO:0003073 legume fruit nitrogen content
+* TO:0003074 root nitrogen content
+* TO:0003075 stem phosphorus content
+* TO:0003076 second order infructescence phosphorus content
+* TO:0003077 infructescence phosphorus content
+* TO:0003078 pepo fruit phosphorus content
 ● TO:0003079 second order infructescence phosphorus content
 ● TO:0003080 tuberous root tuber phosphorus content
 ● TO:0003081 subterranean shoot axis tuber phosphorus content
