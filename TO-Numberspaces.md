@@ -1,5 +1,9 @@
 In use: 
 * TO:0000001 to TO:0001112
+* TO:0002600 to TO:0002768
+* TO:0006001 to TO:0006069
+* TO:1000001 to TO:1000073 - Terms from the TermGenie tool
+* TO:2000000 to TO:2999999- Anne Thessen: TO terms for Planteome Knowledge graph
 
 Older Terms Added:
 * TO:0001061- inflorescence axis thickness
@@ -57,7 +61,7 @@ Older Terms Added:
 * TO:1000074- linolenic acid content
 * TO:1000075- palmitic acid content
 
-**Aug 2023 Release V5.0 New terms:**
+**July 2023 Release V5.0 New terms:**
 * TO:0001111- Heterodera glycines response
 * TO:0001112- root width
 * TO:0001113- leaflet morphology trait
@@ -146,14 +150,12 @@ Older Terms Added:
 
 
 
+
+
+
+* TO:0007000- seed volume
+
 Pending: leaflet arrangement
 
-
-Also in use: 
-* TO:0002600 to TO:0002768
-* TO:0006001 to TO:0006069
-* TO:1000001 to TO:1000073 - Terms from the TermGenie tool
-* TO:2000000 to TO:2999999- Anne Thessen: TO terms for Planteome Knowledge graph
-* TO:0007000- seed volume
 
 Obsoletes:
