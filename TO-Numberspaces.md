@@ -51,7 +51,7 @@ Older Terms Added:
 * TO:0001107- hesperidium fruit morphology trait
 * TO:0001108- grain volume trait
 
-October 2020 Release V4.0 New terms:
+**October 2020 Release V4.0 New terms:**
 * TO:0001109- grain color trait
 * TO:0001110- spike inflorescence morphology trait     
 * TO:1000074- linolenic acid content
@@ -143,7 +143,6 @@ October 2020 Release V4.0 New terms:
 * TO:0003048 spike moisture content
 
 **TO:0003049 to TO:0003101 - mineral (phosphorus, carbon, nitrogen and potassium)content traits for AgrO**
-
 
 
 
