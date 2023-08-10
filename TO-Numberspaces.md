@@ -146,7 +146,7 @@ Older Terms Added:
 * TO:0003047 cob moisture content
 * TO:0003048 spike moisture content
 
-**TO:0003049 to TO:0003101 - 53 mineral (phosphorus, carbon, nitrogen and potassium)content traits for AgrO**
+**TO:0003049 to TO:0003101 - 53 mineral (potassium, nitrogen, phosphorus and carbon) content traits for AgrO**
 * TO:0003049 leaf potassium content (leaf (PO:0025034))
 * TO:0003050 stem potassium content
 * TO:0003051 infructescence potassium content
