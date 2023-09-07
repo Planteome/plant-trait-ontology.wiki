@@ -63,25 +63,25 @@
 * TO:0001108- grain volume trait
 
 **Terms for mineral contents in shoot and root systems**
-root system aluminium content  TO:1000025
-root system arsenic content TO:1000026
-root system boron content TO:1000027
-root system barium content TO:1000028
-root system calcium content TO:1000029
-root system cadmium content TO:1000030
-root system cobalt content TO:1000031
-root system chromium content TO:1000032
-root system copper content TO:1000033
-root system iron content TO:1000034
-root system iodine content TO:1000035
-root system potassium content TO:1000036
-root system lithium content TO:1000037
-root system magnesium content TO:1000038
-root system manganese content TO:1000039
-root system molybdenum content TO:1000040
-root system sodium content TO:1000041
-root system nickel content TO:1000042
-root system phosphorus content TO:1000043
+* root system aluminium content  TO:1000025
+* root system arsenic content TO:1000026
+* root system boron content TO:1000027
+* root system barium content TO:1000028
+* root system calcium content TO:1000029
+* root system cadmium content TO:1000030
+* root system cobalt content TO:1000031
+* root system chromium content TO:1000032
+* root system copper content TO:1000033
+* root system iron content TO:1000034
+* root system iodine content TO:1000035
+* root system potassium content TO:1000036
+* root system lithium content TO:1000037
+* root system magnesium content TO:1000038
+* root system manganese content TO:1000039
+* root system molybdenum content TO:1000040
+* root system sodium content TO:1000041
+* root system nickel content TO:1000042
+* root system phosphorus content TO:1000043
 root system lead content TO:1000044
 root system rubidium content TO:1000045
 root system sulfur content TO:1000046
