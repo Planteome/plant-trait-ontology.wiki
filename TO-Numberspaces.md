@@ -5,7 +5,21 @@ In use:
 * TO:1000001 to TO:1000073 - Terms from the TermGenie tool
 * TO:2000000 to TO:2999999- Anne Thessen: TO terms for Planteome Knowledge graph (not integrated yet)
 
-Older Terms Added:
+**September 2018 Release V3.0 New terms:**
+* TO:0000996 flag leaf area
+* TO:0000997 polished grain length
+* TO:0000998 polished grain width
+* TO:0000999 polished grain length to width ratio
+* TO:0001051 root hair density
+* TO:0001052 root cortex cross-sectional area 
+* TO:0001053 subterranean shoot axis tuber length
+* TO:0001054 root stele cross-sectional area
+* TO:0001055 root aerenchyma cross-sectional area
+* TO:0001056 root cross sectional area
+* TO:0001057 root system width
+* TO:0001058 root system depth
+* TO:0001059 root system width to depth ratio
+* TO:0001060 subterranean shoot axis tuber width
 * TO:0001061- inflorescence axis thickness
 * TO:0001062- number of panicle internodes
 * TO:0001063- panicle inflorescence internode length
