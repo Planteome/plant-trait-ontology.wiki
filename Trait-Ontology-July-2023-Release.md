@@ -84,8 +84,8 @@
 * TO:0003048 spike moisture content
 
 **TO:0003049 to TO:0003101 - 53 mineral (potassium, nitrogen, phosphorus and carbon) content traits**
-* TO:0003049 leaf potassium content (leaf (PO:0025034))
-* TO:0003050 stem potassium content
+*TO:0003049 leaf potassium content (leaf (PO:0025034))
+*TO:0003050 stem potassium content
 * TO:0003051 infructescence potassium content
 * TO:0003052 pepo fruit potassium content
 * TO:0003053 second order infructescence potassium content
