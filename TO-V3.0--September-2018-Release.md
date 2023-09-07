@@ -82,15 +82,15 @@
 * root system sodium content TO:1000041
 * root system nickel content TO:1000042
 * root system phosphorus content TO:1000043
-root system lead content TO:1000044
-root system rubidium content TO:1000045
-root system sulfur content TO:1000046
-root system selenium content TO:1000047
-root system silicon content TO:1000048
-root system strontium content TO:1000049
-root system zinc content TO:1000050
-shoot system aluminium content TO:1000051
-shoot system arsenic content TO:1000052
+* root system lead content TO:1000044
+* root system rubidium content TO:1000045
+* root system sulfur content TO:1000046
+* root system selenium content TO:1000047
+* root system silicon content TO:1000048
+* root system strontium content TO:1000049
+* root system zinc content TO:1000050
+* shoot system aluminium content TO:1000051
+* shoot system arsenic content TO:1000052
 shoot system boron content TO:1000053
 shoot system barium content TO:1000054
 shoot system calcium content TO:1000055
