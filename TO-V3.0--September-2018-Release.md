@@ -62,3 +62,54 @@
 * TO:0001107- hesperidium fruit morphology trait
 * TO:0001108- grain volume trait
 
+**Terms for mineral contents in shoot and root systems**
+root system aluminium content  TO:1000025
+root system arsenic content TO:1000026
+root system boron content TO:1000027
+root system barium content TO:1000028
+root system calcium content TO:1000029
+root system cadmium content TO:1000030
+root system cobalt content TO:1000031
+root system chromium content TO:1000032
+root system copper content TO:1000033
+root system iron content TO:1000034
+root system iodine content TO:1000035
+root system potassium content TO:1000036
+root system lithium content TO:1000037
+root system magnesium content TO:1000038
+root system manganese content TO:1000039
+root system molybdenum content TO:1000040
+root system sodium content TO:1000041
+root system nickel content TO:1000042
+root system phosphorus content TO:1000043
+root system lead content TO:1000044
+root system rubidium content TO:1000045
+root system sulfur content TO:1000046
+root system selenium content TO:1000047
+root system silicon content TO:1000048
+root system strontium content TO:1000049
+root system zinc content TO:1000050
+shoot system aluminium content TO:1000051
+shoot system arsenic content TO:1000052
+shoot system boron content TO:1000053
+shoot system barium content TO:1000054
+shoot system calcium content TO:1000055
+shoot system cadmium content TO:1000056
+shoot system cobalt content TO:1000057
+shoot system chromium content TO:1000058
+shoot system copper content TO:1000059
+shoot system iron content TO:1000060
+shoot system iodine content TO:1000061
+shoot system lithium content TO:1000062
+shoot system magnesium content TO:1000063
+shoot system manganese content TO:1000064
+shoot system molybdenum content TO:1000065
+shoot system nickel content TO:1000066
+shoot system lead content TO:1000067
+shoot system rubidium content TO:1000068
+shoot system sulfur content TO:1000069
+shoot system selenium content TO:1000070
+shoot system silicon content TO:1000071
+shoot system strontium content TO:1000072
+shoot system zinc content TO:1000073
+
