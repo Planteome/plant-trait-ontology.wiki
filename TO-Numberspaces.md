@@ -1,5 +1,5 @@
 See each release for terms created:
-* [TO-V5.0-July-2023-Release](https://github.com/Planteome/plant-trait-ontology/wiki/TO-V5.0-July-2023-Release)
+[TO-V5.0-July-2023-Release](https://github.com/Planteome/plant-trait-ontology/wiki/TO-V5.0-July-2023-Release)
 
 In use: 
 * TO:0000001 to TO:0001142
