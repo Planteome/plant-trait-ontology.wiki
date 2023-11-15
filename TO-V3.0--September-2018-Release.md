@@ -91,25 +91,25 @@
 * root system zinc content TO:1000050
 * shoot system aluminium content TO:1000051
 * shoot system arsenic content TO:1000052
-shoot system boron content TO:1000053
-shoot system barium content TO:1000054
-shoot system calcium content TO:1000055
-shoot system cadmium content TO:1000056
-shoot system cobalt content TO:1000057
-shoot system chromium content TO:1000058
-shoot system copper content TO:1000059
-shoot system iron content TO:1000060
-shoot system iodine content TO:1000061
-shoot system lithium content TO:1000062
-shoot system magnesium content TO:1000063
-shoot system manganese content TO:1000064
-shoot system molybdenum content TO:1000065
-shoot system nickel content TO:1000066
-shoot system lead content TO:1000067
-shoot system rubidium content TO:1000068
-shoot system sulfur content TO:1000069
-shoot system selenium content TO:1000070
-shoot system silicon content TO:1000071
-shoot system strontium content TO:1000072
-shoot system zinc content TO:1000073
+* shoot system boron content TO:1000053
+* shoot system barium content TO:1000054
+* shoot system calcium content TO:1000055
+* shoot system cadmium content TO:1000056
+* shoot system cobalt content TO:1000057
+* shoot system chromium content TO:1000058
+* shoot system copper content TO:1000059
+* shoot system iron content TO:1000060
+* shoot system iodine content TO:1000061
+* shoot system lithium content TO:1000062
+* shoot system magnesium content TO:1000063
+* shoot system manganese content TO:1000064
+* shoot system molybdenum content TO:1000065
+* shoot system nickel content TO:1000066
+* shoot system lead content TO:1000067
+* shoot system rubidium content TO:1000068
+* shoot system sulfur content TO:1000069
+* shoot system selenium content TO:1000070
+* shoot system silicon content TO:1000071
+* shoot system strontium content TO:1000072
+* shoot system zinc content TO:1000073
 
