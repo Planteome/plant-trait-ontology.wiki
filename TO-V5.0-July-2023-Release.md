@@ -66,7 +66,7 @@
 * TO:0003032 pepo fresh weight
 * TO:0003033 pepo dry weight
 
-**TO:0003034 to TO:0003048 - 15 moisture content traits**
+**TO:0003034 to TO:0003048- 15 moisture content traits**
 * TO:0003034 leaf moisture content
 * TO:0003035 stem moisture content
 * TO:0003036 root moisture content
@@ -83,7 +83,7 @@
 * TO:0003047 cob moisture content
 * TO:0003048 spike moisture content
 
-**TO:0003049 to TO:0003101 - 53 mineral (potassium, nitrogen, phosphorus and carbon) content traits**
+**TO:0003049 to TO:0003101- 53 mineral (potassium, nitrogen, phosphorus and carbon) content traits**
 * TO:0003049 leaf potassium content (leaf (PO:0025034))
 * TO:0003050 stem potassium content
 * TO:0003051 infructescence potassium content
