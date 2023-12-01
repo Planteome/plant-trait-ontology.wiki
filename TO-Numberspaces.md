@@ -19,12 +19,12 @@ New:
 * TO:0001143 antioxidant activity trait
 * TO:0001144 Oomycete disease response trait
 
-### Nov-Dec 2023 Organizing: TO:0000439 fungal disease response 
+Nov-Dec 2023 Organizing: TO:0000439 fungal disease response 
 * Created new term for Oomycete disease response traits (TO:0001144) and moved Oomycete disease responses into it, from the fungal disease class
 * Changed 'resistance' to 'response' in names
 * Added NCBI taxon IDS to all terms that have a single causal agent
 
-### Obsoleted the following terms as they had no def'n, no annotations, and/or were grouping classes etc 
+Obsoleted the following terms as they had no def'n, no annotations, and/or were grouping classes etc 
 * chickpea pod borer TO:0020006
 * chickpea botrytis grey mold response TO:0020011
 * chickpea fusarium wild resistance TO:0020012
