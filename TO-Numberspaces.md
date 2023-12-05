@@ -18,6 +18,10 @@ Pending: leaflet arrangement trait
 New: 
 * TO:0001143 antioxidant activity trait
 * TO:0001144 Oomycete disease response trait
+* TO:0001145 Ascomycete fungal disease response
+* TO:0001146 Basidomycete fungal disease response
+
+
 
 Nov-Dec 2023 Organizing: TO:0000439 fungal disease response 
 * Created new term for Oomycete disease response traits (TO:0001144) and moved Oomycete disease responses into it, from the fungal disease class
