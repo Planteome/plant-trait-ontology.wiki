@@ -20,6 +20,7 @@ New:
 * TO:0001144 Oomycete disease response trait
 * TO:0001145 Ascomycete fungal disease response
 * TO:0001146 Basidomycete fungal disease response
+* TO:0001147 Fusarium solani disease response
 
 
 
