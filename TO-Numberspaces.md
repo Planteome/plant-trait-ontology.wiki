@@ -23,7 +23,6 @@ New:
 * TO:0001147 Fusarium solani disease response
 
 
-
 Nov-Dec 2023 Organizing: TO:0000439 fungal disease response 
 * Created new term for Oomycete disease response traits (TO:0001144) and moved Oomycete disease responses into it, from the fungal disease class
 * Changed 'resistance' to 'response' in names
@@ -38,6 +37,10 @@ Obsoleted the following terms as they had no def'n, no annotations, and/or were 
 * chickpea colleotrichum blight response TO:0020013
 * chickpea ascochyta blight response TO:0020014
 * fungal blight disease resistance TO:0000664
+
+New Terms for plant gall morphology:
+*  TO:0003500 plant gall morphology
+
 
 
 
