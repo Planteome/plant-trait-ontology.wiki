@@ -1,7 +1,8 @@
 See each release for terms created:
-*  [TO-V5.0-July-2023-Release](https://github.com/Planteome/plant-trait-ontology/wiki/TO-V5.0-July-2023-Release)
-*  [TO-V4.0-October-2020-Release](https://github.com/Planteome/plant-trait-ontology/wiki/TO--V4.0-October-2020-Release)
-*  [TO-V3.0-September-2018-Release](https://github.com/Planteome/plant-trait-ontology/wiki/TO-V3.0--September-2018-Release)
+* [TO-V5.0-July-2023-Release](https://github.com/Planteome/plant-trait-ontology/wiki/TO-V5.0-July-2023-Release)
+* [TO-V4.0-October-2020-Release](https://github.com/Planteome/plant-trait-ontology/wiki/TO--V4.0-October-2020-Release)
+* [TO-V3.0-September-2018-Release](https://github.com/Planteome/plant-trait-ontology/wiki/TO-V3.0--September-2018-Release)
+* [TO-V5.0-Spring 2024-Release] https://github.com/Planteome/plant-trait-ontology/wiki/TO-V6-Date:-TBA
 
 
 In use: 
