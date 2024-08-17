@@ -10,6 +10,9 @@ New:
 * TO:0001151 freezing stress response
 * TO:0001152 frost damage stress response
 * TO:0001153 survival rate after freezing temperature stress
+* TO:0001154 peanut early leaf spot disease response
+* TO:0001155 peanut late leaf spot disease response
+* TO:0001156 tomato spotted wilt virus response
 
 
 Nov-Dec 2023 Organizing: TO:0000439 fungal disease response
