@@ -23,18 +23,18 @@ Nov-Dec 2023 Organizing: TO:0000439 fungal disease response
     Fixed mappings on CO_330-potato-traits for late blight traits and antioxidant traits
     Fixed annotations to 77 Soybase QTLs for Phythoptera- moved to TO:0001144 Oomycete disease response trait
 
-Obsoleted the following terms as they had no def'n, no annotations, and/or were grouping classes etc
+Obsoleted the following terms, may have had no def'n, no annotations, and/or were grouping classes etc
 
-    chickpea pod borer TO:0020006
-    chickpea botrytis grey mold response TO:0020011
-    chickpea fusarium wild resistance TO:0020012
-    chickpea colleotrichum blight response TO:0020013
-    chickpea ascochyta blight response TO:0020014
-    fungal blight disease resistance TO:0000664
-    phosphorus toxicity TO:0020112
-    relative phosphorus concentration TO:0000645
-    relative phosphorus uptake  TO:0000648
-    relative phosphorus utilization efficiency TO:0000627
+* chickpea pod borer TO:0020006
+* chickpea botrytis grey mold response TO:0020011
+* chickpea fusarium wild resistance TO:0020012
+* chickpea colleotrichum blight response TO:0020013
+* chickpea ascochyta blight response TO:0020014
+* fungal blight disease resistance TO:0000664
+* phosphorus toxicity TO:0020112
+* relative phosphorus concentration TO:0000645
+* relative phosphorus uptake  TO:0000648
+* relative phosphorus utilization efficiency TO:0000627
 
 New Terms for plant gall morphology:
 * TO:0003500 plant gall morphology
