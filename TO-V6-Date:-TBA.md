@@ -31,7 +31,10 @@ Obsoleted the following terms as they had no def'n, no annotations, and/or were 
     chickpea colleotrichum blight response TO:0020013
     chickpea ascochyta blight response TO:0020014
     fungal blight disease resistance TO:0000664
-
+    phosphorus toxicity TO:0020112
+    relative phosphorus concentration TO:0000645
+    relative phosphorus uptake  TO:0000648
+    relative phosphorus utilization efficiency TO:0000627
 
 New Terms for plant gall morphology:
 * TO:0003500 plant gall morphology
