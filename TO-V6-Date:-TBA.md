@@ -40,6 +40,5 @@ New Terms for plant gall morphology:
 * TO:0003500 plant gall morphology
 
 Created definitions for the following terms:
-* TO:0000062 phenol reaction
-- Added definition, moved to be an enzyme activity trait
+* TO:0000062 phenol reaction-  Added definition, moved to be an enzyme activity trait
 
