@@ -36,6 +36,7 @@ Obsoleted the following terms, may have had no def'n, no annotations, and/or wer
 * relative phosphorus uptake  TO:0000648
 * relative phosphorus utilization efficiency TO:0000627
 * starchiness TO:0000698
+* TO:0006008 carbohydrate derivative content
 
 New Terms for plant gall morphology:
 * TO:0003500 plant gall morphology
