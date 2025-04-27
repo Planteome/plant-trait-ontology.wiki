@@ -6,6 +6,7 @@ Mac instructions
 * Easy way: download those 2 files:
  
 ~~[http://build.berkeleybop.org/userContent/owltools/owltools](http://build.berkeleybop.org/userContent/owltools/owltools)~~
+
 ~~[http://build.berkeleybop.org/userContent/owltools/owltools-runner-all.jar ](http://build.berkeleybop.org/userContent/owltools/owltools-runner-all.jar)~~
 
 * Copy the files in the following directory: /usr/local/bin
