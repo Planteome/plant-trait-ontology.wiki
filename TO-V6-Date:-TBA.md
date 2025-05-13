@@ -44,6 +44,6 @@ Obsoleted the following terms, may have had no def'n, no annotations, and/or wer
 New Terms for plant gall morphology:
 * TO:0003500 plant gall morphology
 
-Created definitions for the following terms:
+Created definitions for the following terms: See "TO_Classes_Without_Def" sheet 
 * TO:0000062 phenol reaction-  Added definition, moved to be an enzyme activity trait
 
