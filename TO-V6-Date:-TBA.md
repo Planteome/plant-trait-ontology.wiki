@@ -13,6 +13,7 @@ New:
 * TO:0001154 peanut early leaf spot disease response
 * TO:0001155 peanut late leaf spot disease response
 * TO:0001156 tomato spotted wilt virus response
+* TO:0001157 seed moisture content
 
 
 Nov-Dec 2023 Organizing: TO:0000439 fungal disease response
