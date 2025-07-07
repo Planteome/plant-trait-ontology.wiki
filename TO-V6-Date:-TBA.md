@@ -36,10 +36,11 @@ Obsoleted the following terms, may have had no def'n, no annotations, and/or wer
 * relative phosphorus concentration TO:0000645
 * relative phosphorus uptake  TO:0000648
 * relative phosphorus utilization efficiency TO:0000627
-* starchiness TO:0000698
-* carbohydrate derivative content TO:0006008
+* TO:0000698 starchiness
+* TO:0006008 carbohydrate derivative content 
 * TO:0000491 fat and essential oil composition related trait
 * TO:0000488 seed composition quality trait
+* TO:0000489 carbohydrate composition related trait
 
 
 New Terms for plant gall morphology:
