@@ -42,6 +42,7 @@ Obsoleted the following terms, may have had no def'n, no annotations, and/or wer
 * TO:0000491 fat and essential oil composition related trait
 * TO:0000488 seed composition quality trait
 * TO:0000489 carbohydrate composition related trait
+* TO:0000640 total root number 
 
 
 New Terms for plant gall morphology:
