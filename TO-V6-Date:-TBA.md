@@ -54,6 +54,10 @@ Obsoleted the following terms, may have had no def'n, no annotations, and/or wer
 * TO:0000151 rice skipper resistance
 *  TO:0000332 rice whorl maggot resistance
 * TO:0000569 white-backed planthopper egg mortality
+* TO:0000639 seed fertility
+* TO:0000497 fertility restoration trait
+
+
 
 
 New Terms for plant gall morphology:
