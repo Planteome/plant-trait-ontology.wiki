@@ -22,6 +22,13 @@ New:
 * TO:0001163 Diptera damage response trait
 * TO:0001164 Hemiptera damage response trait
 * TO:0001165 Thysanoptera damage response trait
+* TO:0001166 starch quality trait
+* TO:0001167 starch gelatinization trait
+* TO:0001168 basal axillary shoot system morphology trait
+* TO:0001169 stomatal complex presence trait
+* TO:0001170 
+
+
 
 
 Nov-Dec 2023 Organizing: TO:0000439 fungal disease response
