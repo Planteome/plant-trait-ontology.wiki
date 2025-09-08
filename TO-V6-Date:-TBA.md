@@ -27,7 +27,7 @@ New:
 * TO:0001168 basal axillary shoot system morphology trait
 * TO:0001169 stomatal complex presence trait
 * TO:0001170 fatty acid content
-
+* TO:0001171 seedling hypocotyl weight
 
 
 
