@@ -64,8 +64,6 @@ Obsoleted the following terms, may have had no def'n, no annotations, and/or wer
 
 * TO:0006008 carbohydrate derivative content 
 
-
-
 * TO:0020006 chickpea pod borer
 * TO:0020011 chickpea botrytis grey mold response
 * TO:0020012 chickpea fusarium wild resistance
@@ -73,16 +71,5 @@ Obsoleted the following terms, may have had no def'n, no annotations, and/or wer
 * TO:0020014 chickpea ascochyta blight response
 
 * TO:0020112 phosphorus toxicity
-
-
-
-
-* TO:0000639 seed fertility
-* TO:0000497 fertility restoration trait
-* TO:0000745 subterranean shoot axis tuber appearance
-
-
-
-
 
 
