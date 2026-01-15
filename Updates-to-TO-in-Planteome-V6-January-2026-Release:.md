@@ -64,6 +64,7 @@ Obsoleted the following terms, may have had no def'n, no annotations, and/or wer
 * TO:0000569 white-backed planthopper egg mortality
 * TO:0000639 seed fertility
 * TO:0000497 fertility restoration trait
+* TO:0000745 subterranean shoot axis tuber appearance
 
 
 
