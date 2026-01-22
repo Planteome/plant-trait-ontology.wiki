@@ -108,6 +108,7 @@
 * TO:0000582 inflorescence number
 * TO:0000604 lipid content trait
 * TO:0000638 spike width
+* TO:0000675 ferulic acid content
 * TO:0000680 inflorescence circumference
 * TO:0000691 maize northern leaf blight disease response
 * TO:0000718 wrinkled grain
