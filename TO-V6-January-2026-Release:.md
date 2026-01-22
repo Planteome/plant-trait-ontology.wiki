@@ -87,23 +87,29 @@
 * TO:0020069 spike exsertion
 
 # Revised names and or definitions:
+* TO:0000045 rice udbatta disease response* 
 * TO:0000048 kernel smut disease response
 * TO:0000057 grain moisture content- revised def'n
 * TO:0000069 variegated leaf- revised def'n
+* TO:0000086 rice sheath rot disease response
+* TO:0000129 rice false smut disease response
 * TO:0000189 rootless 
 * TO:0000204 rice seedling blight disease resistance- revised def'n
 * TO:0000243 in vitro regeneration ability - revised def'n
 * TO:0000255 sheath blight disease resistance - revised name and def'n
 * TO:0000271 inflorescence length- revised def'n
 * TO:0000286 submergence response trait - revised def'n
+* TO:0000323 rice stem rot disease response
 * TO:0000329 tiller formation trait- revised name and def'n
 * TO:0000346 tiller number - revised def'n
 * TO:0000354 aluminum response - revised def'n
+* TO:0000356 rice brown spot disease response
 * TO:0000361 stem morphology trait
 * TO:0000392 plant reproduction trait
 * TO:0000414 white rice protein content
 * TO:0000418 rice bakanae disease response
 * TO:0000420 plant fertility trait
+* TO:0000422 rice narrow brown leaf spot disease response
 * TO:0000475 adventitious root thickness
 * TO:0000517 relative shoot elongation under submergence
 * TO:0000556 rhizome dry weight
@@ -123,7 +129,9 @@
 * TO:0002639 shoot axis branching
 * TO:0002705 cucurbit downy mildew response
 * TO:0020002 grain weight to panicle weight ratio
+* TO:0020009 sorghum rust response
 * TO:0020010 sorghum downy mildew response
+* TO:0020062 barley net form net blotch disease response
 * TO:0020077 head drop
 * TO:0020079 beta-cryptoxanthin content
 * TO:0020103 adventitious root length
