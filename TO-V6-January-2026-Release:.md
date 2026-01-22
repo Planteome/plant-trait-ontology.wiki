@@ -121,6 +121,7 @@
 * TO:0002639 shoot axis branching
 * TO:0002705 cucurbit downy mildew response
 * TO:0020002 grain weight to panicle weight ratio
+* TO:0020010 sorghum downy mildew response
 * TO:0020077 head drop
 * TO:0020079 beta-cryptoxanthin content
 * TO:0020103 adventitious root length
