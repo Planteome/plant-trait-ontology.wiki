@@ -87,16 +87,18 @@
 * TO:0020069 spike exsertion
 
 # Revised names and or definitions:
+* TO:0000023 fungal infection related grain discoloration
 * TO:0000045 rice udbatta disease response* 
 * TO:0000048 kernel smut disease response
 * TO:0000057 grain moisture content- revised def'n
 * TO:0000069 variegated leaf- revised def'n
+* TO:0000074 rice blast disease response
 * TO:0000086 rice sheath rot disease response
 * TO:0000129 rice false smut disease response
 * TO:0000189 rootless 
 * TO:0000204 rice seedling blight disease resistance- revised def'n
 * TO:0000243 in vitro regeneration ability - revised def'n
-* TO:0000255 sheath blight disease resistance - revised name and def'n
+* TO:0000255 rice sheath blight disease resistance - revised name and def'n
 * TO:0000271 inflorescence length- revised def'n
 * TO:0000286 submergence response trait - revised def'n
 * TO:0000323 rice stem rot disease response
@@ -105,21 +107,28 @@
 * TO:0000354 aluminum response - revised def'n
 * TO:0000356 rice brown spot disease response
 * TO:0000361 stem morphology trait
+* TO:0000378 rice leaf scald disease response
 * TO:0000392 plant reproduction trait
 * TO:0000414 white rice protein content
 * TO:0000418 rice bakanae disease response
 * TO:0000420 plant fertility trait
 * TO:0000422 rice narrow brown leaf spot disease response
+* TO:0000468 rice leaf blast disease response
 * TO:0000475 adventitious root thickness
+* TO:0000477 rice panicle blast disease response
 * TO:0000517 relative shoot elongation under submergence
 * TO:0000556 rhizome dry weight
 * TO:0000582 inflorescence number
 * TO:0000604 lipid content trait
 * TO:0000628 pearl millet downy mildew resistance
 * TO:0000638 spike width
+* TO:0000662 barley fusarium head blight response
+* TO:0000663 wheat fusarium head blight response
 * TO:0000675 ferulic acid content
 * TO:0000680 inflorescence circumference
 * TO:0000691 maize northern leaf blight disease response
+* TO:0000692 NCLB incubation period trait
+* TO:0000693 NCLB area under disease progress curve
 * TO:0000718 wrinkled grain
 * TO:0000720 leaf midrib color
 * TO:0000806 inflorescence presence
@@ -127,11 +136,25 @@
 * TO:0000940 tassel branch zone length
 * TO:0001006 adventitious root number
 * TO:0002639 shoot axis branching
-* TO:0002705 cucurbit downy mildew response
+* TO:0002702 Cercospora leaf spot response
+* TO:0002705 Cucurbit downy mildew response
 * TO:0020002 grain weight to panicle weight ratio
-* TO:0020009 sorghum rust response
+* TO:0020008 sorghum grain mold disease response
+* TO:0020009 sorghum rust disease response
 * TO:0020010 sorghum downy mildew response
+* TO:0020015 sorghum leaf blight disease response
+* TO:0020053 wheat spot blotch disease response
+* TO:0020054 barley stripe rust disease response
+* TO:0020055 wheat stripe rust disease response
+* TO:0020056 barley leaf rust disease response
+* TO:0020057 wheat leaf rust disease response
+* TO:0020058 barley common root rot response
+* TO:0020059 wheat common root rot response
+* TO:0020061 wheat powdery mildew disease response
 * TO:0020062 barley net form net blotch disease response
+* TO:0020063 barley spot form net blotch disease response
+* TO:0020064 barley septoria disease response
+* TO:0020065 wheat septoria leaf blotch disease response
 * TO:0020077 head drop
 * TO:0020079 beta-cryptoxanthin content
 * TO:0020103 adventitious root length
