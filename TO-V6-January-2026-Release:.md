@@ -87,6 +87,7 @@
 * TO:0020069 spike exsertion
 
 # Revised names and or definitions:
+* TO:0000048 kernel smut disease response
 * TO:0000057 grain moisture content- revised def'n
 * TO:0000069 variegated leaf- revised def'n
 * TO:0000189 rootless 
