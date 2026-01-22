@@ -33,7 +33,7 @@
 New Terms for plant gall morphology:
 * TO:0003500 plant gall morphology
 
-Created definitions for the following terms: See "TO_Classes_Without_Def" sheet 
+#Created definitions for the following terms: See "TO_Classes_Without_Def" sheet 
 * TO:0000062 phenol reaction-  Added definition, moved to be an enzyme activity trait
 
 * Nov-Dec 2023 Organizing: TO:0000439 fungal disease response
@@ -43,7 +43,7 @@ Created definitions for the following terms: See "TO_Classes_Without_Def" sheet
     Fixed mappings on CO_330-potato-traits for late blight traits and antioxidant traits
     Fixed annotations to 77 Soybase QTLs for Phythoptera- moved to TO:0001144 Oomycete disease response trait
 
-Obsoleted the following terms, may have had no def'n, no annotations, and/or were grouping classes etc
+# Obsoleted the following terms, may have had no def'n, no annotations, and/or were grouping classes etc
 * TO:0000001 carbon sensitivity
 * TO:0000012 hydrogen sensitivity
 * TO:0000015 oxygen sensitivity 
