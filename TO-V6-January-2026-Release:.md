@@ -90,6 +90,7 @@
 * TO:0000057 grain moisture content- revised def'n
 * TO:0000069 variegated leaf- revised def'n
 * TO:0000243 in vitro regeneration ability - revised def'n
+* TO:0000255 sheath blight disease resistance - revised name and def'n
 * TO:0000271 inflorescence length- revised def'n
 * TO:0000286 submergence response trait - revised def'n
 * TO:0000329 tiller formation trait- revised name and def'n
