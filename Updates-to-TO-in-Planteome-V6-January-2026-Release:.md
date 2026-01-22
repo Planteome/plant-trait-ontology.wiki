@@ -38,31 +38,19 @@
 * TO:0000036 hybrid incompatibility
 * TO:0000047 sporophytic incompatibility
 * TO:0000049 gametophytic incompatibility
-* TO:0000057 grain moisture content- revised def'n
 * TO:0000061 node shattering
-* TO:0000062 phenol reaction-  Added definition, moved to be an enzyme activity trait
+* TO:0000062 phenol reaction-  moved to be an enzyme activity trait
 * TO:0000063 mimic response
-* TO:0000069 variegated leaf- revised def'n
-* TO:0000243 in vitro regeneration ability - revised def'n
 * TO:0000253 seed dormancy
-* TO:0000271 inflorescence length- revised def'n
-* TO:0000286 submergence response trait - revised def'n
-* TO:0000329 tiller formation trait- revised name and def'n
 * TO:0000345 seed viability
-* TO:0000346 tiller number - revised def'n
-* TO:0000354 aluminum response - revised def'n
 * TO:0000358 female sterility
-* TO:0000361 stem morphology trait
 * TO:0000368 shoot system elongation rate
 * TO:0000374 starch breakdown viscosity
 * TO:0000376 starch consistency viscosity
 * TO:0000379 starch cool paste viscosity
 * TO:0000377 cooked grain elongation
-* TO:0000392 plant reproduction trait
 * TO:0000408 starch hot paste viscosity
 * TO:0000409 starch peak viscosity trait
-* TO:0000414 white rice protein content
-* TO:0000420 plant fertility trait
 * TO:0000421 pollen fertility
 * TO:0000425 anther culturability
 * TO:0000428 callus induction
@@ -73,30 +61,52 @@
 * TO:0000460 light intensity response
 * TO:0000461 basic vegetative phase
 * TO:0000464 albino plantlet differentiation frequency
-* TO:0000475 adventitious root thickness
 * TO:0000485 plant sterility trait
 * TO:0000494 plant pigment content
-* TO:0000517 relative shoot elongation under submergence
 * TO:0000524 submergence tolerance
-* TO:0000556 rhizome dry weight
 * TO:0000567 tiller angle
 * TO:0000580 cytoplasmic male sterility
-* TO:0000582 inflorescence number
-* TO:0000604 lipid content trait
 * TO:0000631 green plantlet differentiation frequency
 * TO:0000635 popping expansion volume
-* TO:0000638 spike width
 * TO:0000651 flour color
 * TO:0000660 axillary bud dormancy
 * TO:0000661 tiller bud dormancy
 * TO:0000666 brown rice yield
-* TO:0000671 flower abortion
+* TO:0000671 flower abortion- revised name, new def'n
 * TO:0000672 bran percentage
-* TO:0000680 inflorescence circumference
 * TO:0000689 grain tenderness
-* TO:0000691 maize northern leaf blight disease response
 * TO:0000692 NCLB incubation period
 * TO:0000693 NCLB area under disease progress curve
+* TO:0002767 rhizome formation
+* TO:0012004 quantum yield
+* TO:0012006 chlorophyll fluorescence trait
+* TO:0020015 sorghum leaf blight resistance
+* TO:0020018 tertiary shoot axis branch number
+* TO:0020019 secondary shoot axis branch number
+* TO:0020020 stem branch number
+* TO:0020069 spike exsertion
+
+# Revised names and or definitions:
+* TO:0000057 grain moisture content- revised def'n
+* TO:0000069 variegated leaf- revised def'n
+* TO:0000243 in vitro regeneration ability - revised def'n
+* TO:0000271 inflorescence length- revised def'n
+* TO:0000286 submergence response trait - revised def'n
+* TO:0000329 tiller formation trait- revised name and def'n
+* TO:0000346 tiller number - revised def'n
+* TO:0000354 aluminum response - revised def'n
+* TO:0000361 stem morphology trait
+* TO:0000392 plant reproduction trait
+* TO:0000414 white rice protein content
+* TO:0000420 plant fertility trait
+* TO:0000475 adventitious root thickness
+* TO:0000517 relative shoot elongation under submergence
+* TO:0000556 rhizome dry weight
+* TO:0000582 inflorescence number
+* TO:0000604 lipid content trait
+* TO:0000638 spike width
+* TO:0000680 inflorescence circumference
+* TO:0000691 maize northern leaf blight disease response
 * TO:0000718 wrinkled grain
 * TO:0000720 leaf midrib color
 * TO:0000806 inflorescence presence
@@ -104,34 +114,11 @@
 * TO:0000940 tassel branch zone length
 * TO:0001006 adventitious root number
 * TO:0002639 shoot axis branching
-* TO:0002767 rhizome formation
-* TO:0012004 quantum yield
-* TO:0012006 chlorophyll fluorescence trait
 * TO:0020002 grain weight to panicle weight ratio
-* TO:0020015 sorghum leaf blight resistance
-* TO:0020018 tertiary shoot axis branch number
-* TO:0020019 secondary shoot axis branch number
-* TO:0020020 stem branch number
-* TO:0020069 spike exsertion
 * TO:0020077 head drop
 * TO:0020079 beta-cryptoxanthin content
 * TO:0020103 adventitious root length
 * TO:0020116 photochemical quenching
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 # Organizing: TO:0000439 fungal disease response
