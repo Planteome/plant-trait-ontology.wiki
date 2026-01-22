@@ -92,33 +92,47 @@
 * TO:0000048 kernel smut disease response
 * TO:0000057 grain moisture content- revised def'n
 * TO:0000069 variegated leaf- revised def'n
+* TO:0000071 anthocyanin content
 * TO:0000074 rice blast disease response
 * TO:0000086 rice sheath rot disease response
+* TO:0000097 amylopectin content
 * TO:0000129 rice false smut disease response
 * TO:0000164 plant stress reponse trait
 * TO:0000168 abiotic plant stress response trait
 * TO:0000179 biotic plant stress trait
 * TO:0000189 rootless 
 * TO:0000204 rice seedling blight disease resistance- revised def'n
+* TO:0000211 starch gel consistency
 * TO:0000243 in vitro regeneration ability - revised def'n
 * TO:0000255 rice sheath blight disease resistance - revised name and def'n
 * TO:0000259 high temperature stress response
 * TO:0000271 inflorescence length- revised def'n
 * TO:0000286 submergence response trait - revised def'n
+* TO:0000300 glucose content
+* TO:0000301 xanthophyll content
 * TO:0000303 low temperature stress response
+* TO:0000307 hexose content
+* TO:0000318 reducing sugar content
 * TO:0000323 rice stem rot disease response
 * TO:0000329 tiller formation trait- revised name and def'n
+* TO:0000340 total soluble sugar content
 * TO:0000346 tiller number - revised def'n
 * TO:0000354 aluminum response - revised def'n
 * TO:0000356 rice brown spot disease response
 * TO:0000361 stem morphology trait
+* TO:0000374 starch breakdown viscosity
+* TO:0000376 starch consistency viscosity
 * TO:0000378 rice leaf scald disease response
+* TO:0000379 starch cool paste viscosity
 * TO:0000392 plant reproduction trait
+* TO:0000408 starch hot paste viscosity
+* TO:0000412 starch setback viscosity
 * TO:0000414 white rice protein content
 * TO:0000418 rice bakanae disease response
 * TO:0000420 plant fertility trait
 * TO:0000422 rice narrow brown leaf spot disease response
 * TO:0000432 temperature stress response trait
+* TO:0000462 starch gelatinization temperature
 * TO:0000468 rice leaf blast disease response
 * TO:0000475 adventitious root thickness
 * TO:0000477 rice panicle blast disease response
@@ -136,6 +150,8 @@
 * TO:0000691 maize northern leaf blight disease response
 * TO:0000692 NCLB incubation period trait
 * TO:0000693 NCLB area under disease progress curve
+* TO:0000696 starch content
+* TO:0000702 starch concentration
 * TO:0000718 wrinkled grain
 * TO:0000720 leaf midrib color
 * TO:0000769 seedling hypocotyl morphology trait
@@ -153,10 +169,15 @@
 * TO:0002642 fiber content trait
 * TO:0002644 dry matter digestibility
 * TO:0002647 starch digestibility
+* TO:0002658 starch grain synthesis
 * TO:0002693 gravity response trait
 * TO:0002702 Cercospora leaf spot response
 * TO:0002705 Cucurbit downy mildew response
 * TO:0002728 fruit quality trai
+* TO:0006004 raffinose content
+* TO:0006005 fructose content
+* TO:0006006 monosaccharide content
+* TO:0006007 polysaccharide content
 * TO:0020002 grain weight to panicle weight ratio
 * TO:0020008 sorghum grain mold disease response
 * TO:0020009 sorghum rust disease response
