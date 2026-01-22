@@ -107,6 +107,7 @@
 * TO:0000556 rhizome dry weight
 * TO:0000582 inflorescence number
 * TO:0000604 lipid content trait
+* TO:0000628 pearl millet downy mildew resistance
 * TO:0000638 spike width
 * TO:0000675 ferulic acid content
 * TO:0000680 inflorescence circumference
@@ -118,6 +119,7 @@
 * TO:0000940 tassel branch zone length
 * TO:0001006 adventitious root number
 * TO:0002639 shoot axis branching
+* TO:0002705 cucurbit downy mildew response
 * TO:0020002 grain weight to panicle weight ratio
 * TO:0020077 head drop
 * TO:0020079 beta-cryptoxanthin content
