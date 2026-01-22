@@ -1,4 +1,4 @@
-New: 
+# New terms added: 
 * TO:0001143 antioxidant activity trait
 * TO:0001144 Oomycete disease response trait
 * TO:0001145 Ascomycete fungal disease response
