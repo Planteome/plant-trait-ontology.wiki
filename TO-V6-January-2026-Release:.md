@@ -29,7 +29,7 @@
 * TO:0001170 fatty acid content
 * TO:0001171 seedling hypocotyl weight
 * TO:0001172 polyphenol compound content
-* TO:0003500 plant gall morphology new term for plant gall morphology
+* TO:0003500 plant gall morphology
 
 # Created definitions for the following terms: 
 * TO:0000020 black streak dwarf virus resistance
