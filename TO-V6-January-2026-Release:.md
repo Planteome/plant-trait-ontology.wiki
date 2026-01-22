@@ -95,12 +95,17 @@
 * TO:0000074 rice blast disease response
 * TO:0000086 rice sheath rot disease response
 * TO:0000129 rice false smut disease response
+* TO:0000164 plant stress reponse trait
+* TO:0000168 abiotic plant stress response trait
+* TO:0000179 biotic plant stress trait
 * TO:0000189 rootless 
 * TO:0000204 rice seedling blight disease resistance- revised def'n
 * TO:0000243 in vitro regeneration ability - revised def'n
 * TO:0000255 rice sheath blight disease resistance - revised name and def'n
+* TO:0000259 high temperature stress response
 * TO:0000271 inflorescence length- revised def'n
 * TO:0000286 submergence response trait - revised def'n
+* TO:0000303 low temperature stress response
 * TO:0000323 rice stem rot disease response
 * TO:0000329 tiller formation trait- revised name and def'n
 * TO:0000346 tiller number - revised def'n
@@ -113,9 +118,11 @@
 * TO:0000418 rice bakanae disease response
 * TO:0000420 plant fertility trait
 * TO:0000422 rice narrow brown leaf spot disease response
+* TO:0000432 temperature stress response trait
 * TO:0000468 rice leaf blast disease response
 * TO:0000475 adventitious root thickness
 * TO:0000477 rice panicle blast disease response
+* TO:0000482  chemical stress sensitivity
 * TO:0000517 relative shoot elongation under submergence
 * TO:0000556 rhizome dry weight
 * TO:0000582 inflorescence number
@@ -131,18 +138,32 @@
 * TO:0000693 NCLB area under disease progress curve
 * TO:0000718 wrinkled grain
 * TO:0000720 leaf midrib color
+* TO:0000769 seedling hypocotyl morphology trait
+* TO:0000772 seedling mesocotyl morphology trait
+* TO:0000774 seedling cotyledon morphology trait
 * TO:0000806 inflorescence presence
 * TO:0000939 tassel spike length
 * TO:0000940 tassel branch zone length
+* TO:0000949 seedling growth and development trait
 * TO:0001006 adventitious root number
+* TO:0001150 chilling stress response
+* TO:0001151 freezing stress response
 * TO:0002639 shoot axis branching
+* TO:0002641 acid detergent fiber content
+* TO:0002642 fiber content trait
+* TO:0002644 dry matter digestibility
+* TO:0002647 starch digestibility
+* TO:0002693 gravity response trait
 * TO:0002702 Cercospora leaf spot response
 * TO:0002705 Cucurbit downy mildew response
+* TO:0002728 fruit quality trai
 * TO:0020002 grain weight to panicle weight ratio
 * TO:0020008 sorghum grain mold disease response
 * TO:0020009 sorghum rust disease response
 * TO:0020010 sorghum downy mildew response
 * TO:0020015 sorghum leaf blight disease response
+* TO:0020051 barley leaf scald disease response
+* TO:0020052 barley spot blotch disease response
 * TO:0020053 wheat spot blotch disease response
 * TO:0020054 barley stripe rust disease response
 * TO:0020055 wheat stripe rust disease response
@@ -150,6 +171,7 @@
 * TO:0020057 wheat leaf rust disease response
 * TO:0020058 barley common root rot response
 * TO:0020059 wheat common root rot response
+* TO:0020060 barley powdery mildew disease response
 * TO:0020061 wheat powdery mildew disease response
 * TO:0020062 barley net form net blotch disease response
 * TO:0020063 barley spot form net blotch disease response
@@ -157,6 +179,7 @@
 * TO:0020065 wheat septoria leaf blotch disease response
 * TO:0020077 head drop
 * TO:0020079 beta-cryptoxanthin content
+* TO:0020080 stover organic matter digestibility
 * TO:0020103 adventitious root length
 * TO:0020116 photochemical quenching
 
