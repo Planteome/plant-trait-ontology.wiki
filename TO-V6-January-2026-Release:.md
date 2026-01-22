@@ -101,6 +101,7 @@
 * TO:0000361 stem morphology trait
 * TO:0000392 plant reproduction trait
 * TO:0000414 white rice protein content
+* TO:0000418 rice bakanae disease response
 * TO:0000420 plant fertility trait
 * TO:0000475 adventitious root thickness
 * TO:0000517 relative shoot elongation under submergence
