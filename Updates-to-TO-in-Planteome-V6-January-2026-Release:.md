@@ -29,9 +29,9 @@
 * TO:0001170 fatty acid content
 * TO:0001171 seedling hypocotyl weight
 * TO:0001172 polyphenol compound content
+* TO:0003500 plant gall morphology New Term for plant gall morphology
 
-New Terms for plant gall morphology:
-* TO:0003500 plant gall morphology
+
 
 # Created definitions for the following terms: 
 * TO:0000020 black streak dwarf virus resistance
@@ -115,26 +115,18 @@ New Terms for plant gall morphology:
 
 
 
-* TO:0001167 starch gelatinization trait | A starch quality trait (TO:0001166) which is the tendency of a starch granule (GO:0043036) to swell and absorb water. 
 
 
 
 
 
 
-
-
-
-
-
-
-
-* Nov-Dec 2023 Organizing: TO:0000439 fungal disease response
-- Created new term for Oomycete disease response traits (TO:0001144) and moved Oomycete disease responses into it, from the fungal disease class
-    Changed 'resistance' to 'response' in names
-    Added NCBI taxon IDS to all terms that have a single causal agent
-    Fixed mappings on CO_330-potato-traits for late blight traits and antioxidant traits
-    Fixed annotations to 77 Soybase QTLs for Phythoptera- moved to TO:0001144 Oomycete disease response trait
+# Organizing: TO:0000439 fungal disease response
+* Created new term for Oomycete disease response traits (TO:0001144) and moved Oomycete disease responses into it, from the fungal disease class
+* Changed 'resistance' to 'response' in names
+* Added NCBI taxon IDS to all terms that have a single causal agent
+* Fixed mappings on CO_330-potato-traits for late blight traits and antioxidant traits
+* Fixed annotations to 77 Soybase QTLs for Phythoptera- moved to TO:0001144 Oomycete disease response trait
 
 # Obsoleted the following terms, may have had no def'n, no annotations, and/or were grouping classes etc
 * TO:0000001 carbon sensitivity
