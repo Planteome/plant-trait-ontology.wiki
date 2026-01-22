@@ -29,9 +29,7 @@
 * TO:0001170 fatty acid content
 * TO:0001171 seedling hypocotyl weight
 * TO:0001172 polyphenol compound content
-* TO:0003500 plant gall morphology New Term for plant gall morphology
-
-
+* TO:0003500 plant gall morphology new term for plant gall morphology
 
 # Created definitions for the following terms: 
 * TO:0000020 black streak dwarf virus resistance
@@ -105,6 +103,21 @@
 * TO:0000939 tassel spike length
 * TO:0000940 tassel branch zone length
 * TO:0001006 adventitious root number
+* TO:0002639 shoot axis branching
+* TO:0002767 rhizome formation
+* TO:0012004 quantum yield
+* TO:0012006 chlorophyll fluorescence trait
+* TO:0020002 grain weight to panicle weight ratio
+* TO:0020015 sorghum leaf blight resistance
+* TO:0020018 tertiary shoot axis branch number
+* TO:0020019 secondary shoot axis branch number
+* TO:0020020 stem branch number
+* TO:0020069 spike exsertion
+* TO:0020077 head drop
+* TO:0020079 beta-cryptoxanthin content
+* TO:0020103 adventitious root length
+* TO:0020116 photochemical quenching
+
 
 
 
