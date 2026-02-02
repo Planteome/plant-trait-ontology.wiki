@@ -147,6 +147,7 @@
 * TO:0000663 wheat fusarium head blight response
 * TO:0000675 ferulic acid content
 * TO:0000680 inflorescence circumference
+* TO:0000686 fruit moisture content
 * TO:0000691 maize northern leaf blight disease response
 * TO:0000692 NCLB incubation period trait
 * TO:0000693 NCLB area under disease progress curve
