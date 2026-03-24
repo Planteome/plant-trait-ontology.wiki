@@ -10,6 +10,7 @@ In use:
 * TO:0000001 to TO:0001173
 * TO:0002600 to TO:0002768
 * TO:0003000 to TO:0003101- July 2023 release; weights, moisture contents, mineral contents
+* TO:0003500 plant gall morphology
 
 * TO:0006001 to TO:0006069
 * TO:1000001 to TO:1000073 - Terms from the TermGenie tool
@@ -17,22 +18,8 @@ In use:
 
 Pending: leaflet arrangement trait
 
-New: 
-* TO:0001143 antioxidant activity trait
-* TO:0001144 Oomycete disease response trait
-* TO:0001145 Ascomycete fungal disease response
-* TO:0001146 Basidomycete fungal disease response
-* TO:0001147 Fusarium solani disease response
 
-
-Nov-Dec 2023 Organizing: TO:0000439 fungal disease response 
-* Created new term for Oomycete disease response traits (TO:0001144) and moved Oomycete disease responses into it, from the fungal disease class
-* Changed 'resistance' to 'response' in names
-* Added NCBI taxon IDS to all terms that have a single causal agent
-* Fixed mappings on CO_330-potato-traits for late blight traits and antioxidant traits
-* Fixed annotations to 77 Soybase QTLs for Phythoptera- moved to TO:0001144 Oomycete disease response trait
-
-Obsoletes:
+Obsoletes: See Ontology browser for complete list
 * TO:0000001 carbon sensitivity
 * TO:0000002 epigenetic trait
 * TO:0000012 hydrogen sensitivity
