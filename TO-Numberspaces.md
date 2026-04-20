@@ -7,7 +7,7 @@ See each release for terms created:
 
 
 In use: 
-* TO:0000001 to TO:0001172
+* TO:0000001 to TO:0001174
 * TO:0002600 to TO:0002768
 * TO:0003000 to TO:0003101- July 2023 release; weights, moisture contents, mineral contents
 * TO:0003500 plant gall morphology
